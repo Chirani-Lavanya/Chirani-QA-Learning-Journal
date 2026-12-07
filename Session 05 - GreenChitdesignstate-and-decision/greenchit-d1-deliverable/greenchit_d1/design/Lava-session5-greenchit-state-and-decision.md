@@ -10,7 +10,7 @@
 
 ## 1. Claim state diagram
 
-![GreenChit claim state transition diagram](../diagrams/claim-states.png)
+<img width="2720" height="2000" alt="greenchit_claim_state_diagram" src="https://github.com/user-attachments/assets/26172125-7955-4543-afbb-1f32a3d09b3d" />
 
 **Source:** `../diagrams/claim-states.mmd`
 
