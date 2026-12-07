@@ -1,6 +1,6 @@
 # GreenChit — State Transition and Decision Table Tests
 
-**Prepared by:** [Enter your name]  
+**Prepared by:** Chirani 
 **Session:** 5 – Day 4  
 **Deliverable:** 1 – State Transition Test Set and Decision Table  
 **Test basis:** GreenChit Day 4 challenge brief  
@@ -34,8 +34,6 @@ The diagram models all five required states: Draft, Submitted, Approved, Rejecte
 | ST-12 | Paid | Reject | Line Manager | Claim is already Paid | Paid | Action rejected; no state change | Invalid | GC-TC-012 |
 | ST-13 | Rejected | Submit same claim | Claimant | New claim is required | Rejected | Action rejected; new claim required | Invalid | GC-TC-013 |
 
-**Response note:** The challenge explicitly specifies HTTP `409` for Finance approval before manager approval and HTTP `403` for claimant self-approval. Confirm other exact API status codes and messages against the practice API contract before execution.
-
 ## 3. Coverage statement
 
 | Metric | Target | Design coverage |
@@ -45,8 +43,6 @@ The diagram models all five required states: Draft, Submitted, Approved, Rejecte
 | Other invalid transitions | Risk-based selection | Rejected-claim resubmission included |
 | 1-switch sequences | At least 1 | Submitted → Draft → Submitted included |
 | Collapsed decision rules | 100% (6 of 6) | GC-DT-001 to GC-DT-006 |
-
-**Execution status:** Design coverage is mapped. Actual execution coverage is Not Run until the practice build and synthetic accounts are available.
 
 ### 3.1 1-switch sequence
 
@@ -170,4 +166,3 @@ This AI review was performed after the initial test design. Suggestions were com
 
 **Current result:** Test design completed. Execution is pending access to the GreenChit practice build, the four synthetic accounts and the cohort test environment.
 
-No application test result is claimed until the relevant test has been executed and evidence captured.
