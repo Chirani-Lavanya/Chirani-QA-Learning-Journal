@@ -1,9 +1,13 @@
 GreenChit — State Transition and Decision Table Tests
 
 Prepared by: Chirani
+
 Session: 5 – Day 4
+
 Deliverable: 1 – State Transition Test Set and Decision Table
+
 Test basis: GreenChit Day 4 Challenge Brief
+
 Status: Test design completed with AI-assisted review. Practice-build testing completed;scenarios require execution and verification.
 
 ## 1. Claim State Diagram
