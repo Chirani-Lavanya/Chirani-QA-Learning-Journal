@@ -1,0 +1,1 @@
+Save screenshots, API evidence and SQL output for exploratory testing here.

@@ -1,0 +1,21 @@
+
+stateDiagram-v2
+    [*] --> Draft: Create claim [authenticated] / Claimant
+
+    Draft --> Submitted: Submit [valid fields and at least 1 receipt] / Claimant
+    Draft --> Draft: Submit [receipt missing or invalid fields] / Claimant (blocked)
+
+    Submitted --> Submitted: Approve [more required approvals pending] / Assigned approver
+    Submitted --> Approved: Approve [all required approvals recorded] / Final required approver
+
+    Submitted --> Submitted: Finance approves [line manager approval missing] / Finance (blocked, 409)
+    Submitted --> Submitted: Approve own claim [claimant is actor] / Claimant (blocked, 403)
+
+    Submitted --> Rejected: Reject [reason provided] / Line Manager
+    Submitted --> Submitted: Reject [reason missing] / Line Manager (blocked)
+    Submitted --> Draft: Request more information [claim is Submitted] / Line Manager
+
+    Approved --> Paid: Export to payroll [export successful] / Finance
+
+    Paid --> Paid: Reject attempt [claim already Paid] / Line Manager (blocked)
+    Rejected --> Rejected: Resubmit attempt [new claim required - confirm with PO] / Claimant
